@@ -4,4 +4,5 @@ KMR231G LFS SMD Tactile Switch,Part,3,0.67,2.01,https://www.digikey.com/en/produ
 Seeed Studio XIAO ESP32-C3,Part,1,7.88,7.88,https://www.e-komponent.com/113991054-xiao-esp32c3-wifi-b-seeed-studio,e-komponent,Grant,,U1
 2.54mm 1x7 Male Pin Header,Part,2,1.425,2.85,https://www.direnc.net/7-pin-1x7-254mm-erkek-pin-header,Direnc.net,Grant,,"J1, J3"
 2.54mm 1x4 Male Pin Header,Part,1,2.80,2.80,https://www.direnc.net/1x4-erkek-pin-header-2,Direnc.net,Grant,,J2 Header
-Total,,,,19.45,,,,,
+Custom PCB (Currentplayer Shield),PCB,1,5.00,5.00,https://www.pcbway.com/QuickOrderOnline.aspx,PCBWay (MOQ: 5 pcs),Grant,,PCB1
+Total,,,,24.45,,,,,
