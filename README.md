@@ -23,3 +23,7 @@ Currentplayer is a display and button shield designed for the Seeed Studio XIAO 
 
 ## Bill of Materials
 See `BOM.csv` for the full component list and sourcing options.
+## Gallery
+![3D PCB Render](3d%20Pcb.png)
+![PCB Layout - Zoomed](Zoomed%20Pcb.png)
+![PCB Layout - Unzoomed](Unzoomed%20Pcb.png)
